@@ -1,0 +1,4 @@
+Name	Email	Mon	Tue	Wed	Thu	Fri	Sat	Sun	ZoomLink	PhoneNumber	SlackUserID	Priority	Studies
+Researcher One	researcher1@yourinstitution.edu	9:00 AM-5:00 PM	10:00 AM-3:00 PM	9:00 AM-5:00 PM	10:00 AM-5:00 PM	9:00 AM-5:00 PM			https://zoom.us/j/REPLACE	(555) 555-0100	<@SLACK_ID_1>	1	SAS
+Researcher Two	researcher2@yourinstitution.edu	9:00 AM-4:00 PM	9:00 AM-4:00 PM	9:00 AM-4:00 PM	1:00 PM-6:00 PM	1:00 PM-6:00 PM			https://zoom.us/j/REPLACE	(555) 555-0101	<@SLACK_ID_2>	1	GPS&PAL
+Backup Researcher	backup@yourinstitution.edu	1:00 PM-6:00 PM	1:00 PM-6:00 PM	1:00 PM-6:00 PM	1:00 PM-6:00 PM	1:00 PM-6:00 PM			https://zoom.us/j/REPLACE	(555) 555-0102	<@SLACK_ID_3>	2	CREATE

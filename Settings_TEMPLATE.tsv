@@ -1,0 +1,35 @@
+Key	Value	Notes
+LAB_NAME	Mind & Culture Lab	Shown in emails and signatures
+LAB_EMAIL	dukemaclab@gmail.com	Lab inbox for parents + booking/cancel CCs
+LAB_PHONE		Fallback if experimenter has no phone
+LAB_ADDRESS		Lab mailing / visit address
+LAB_WEBSITE		Lab website URL
+LAB_FACEBOOK		Optional social link (leave blank if unused)
+PRINCIPAL_INVESTIGATOR	Dorsa Amir	PI name for consent/reminder footers
+PROTOCOL_NUMBER		REPLACE: IRB/protocol number
+ADMIN_EMAILS		Comma-separated lab admins who can run setup/generate/cancel
+SHIFT_START_BUFFER_MIN	15	Minutes after an RA shift start before they can take a slot
+DEFAULT_ZOOM_LINK		Optional fallback Zoom if experimenter has none
+SLACK_WEBHOOK_URL		Optional incoming webhook for booking pings and Fiabot
+QUALTRICS_DATACENTER	yul1	Qualtrics API host prefix (not duke.qualtrics.com). Token is set via Bookings → Set Qualtrics API token
+DAYS_AHEAD	14	How many days ahead getAvailableSlots looks by default
+EMAIL_BOOKING_SUBJECT	Booking confirmation: {DATE_TIME}	Parent booking confirmation subject
+EMAIL_BOOKING_BODY	Thank you — your booking with the Mind & Culture Lab is confirmed.\n\nStudy: {STUDY_NAME}\nWhen: {DATE_TIME}\nDuration: {DURATION} minutes\nAssigned experimenter: {EXPERIMENTER_NAME}\n\nPlease complete the consent form before the appointment:\n{CONSENT_FORM_URL}\n\nIf you need to cancel please contact us at {LAB_EMAIL}.	Plain-text parent booking body
+EMAIL_BOOKING_BODY_HTML		Optional HTML; leave blank to use code default styled for Mind & Culture Lab
+EMAIL_BOOKING_EXPERIMENTER_SUBJECT	New Appointment: {DATE_TIME}	Experimenter notification subject
+EMAIL_BOOKING_EXPERIMENTER_BODY	You have been assigned a new Mind & Culture Lab appointment.\n\nChild: {CHILD_NAME} ({CHILD_AGE})\nParent: {PARENT_NAME} ({PARENT_EMAIL})\nDate/Time: {DATE_TIME}\nDuration: {DURATION} minutes\n\nThis appointment has been added to your calendar.	Plain-text experimenter booking body
+EMAIL_BOOKING_EXPERIMENTER_BODY_HTML		Optional HTML for experimenter booking email
+EMAIL_REMINDER_SUBJECT	Reminder: Your Mind & Culture Lab appointment tomorrow at {TIME}	~24h reminder subject (consent completed)
+EMAIL_REMINDER_BODY	Dear {PARENT_NAME},\n\nThis is a reminder of your Mind & Culture Lab appointment with {CHILD_NAME} tomorrow at {DATE_TIME}.\n\nZoom: {ZOOM_LINK}\nPhone: {EXPERIMENTER_PHONE}\nDuration: {DURATION} minutes\n\nPlease join from a quiet space. We look forward to seeing you!\n\nBest,\n{EXPERIMENTER_NAME}\n\nPrincipal Investigator: {PRINCIPAL_INVESTIGATOR}\nProtocol #: {PROTOCOL_NUMBER}\n\n--\n{LAB_NAME}\n{LAB_ADDRESS}\n{LAB_WEBSITE}	Plain-text reminder when consent is done — customize study description here
+EMAIL_REMINDER_BODY_HTML		Optional HTML reminder (consent completed)
+EMAIL_REMINDER_CONSENT_NEEDED	IMPORTANT: CONSENT FORM REQUIRED\n\nHi {PARENT_NAME},\n\nReminder: your appointment is tomorrow at {TIME}.\n\nPlease complete the consent form for {CHILD_NAME} before the session:\n{CONSENT_FORM_URL}\n\nWhen: {DATE_TIME}\nDuration: {DURATION} minutes\nExperimenter: {EXPERIMENTER_NAME}\nPhone: {EXPERIMENTER_PHONE}\nZoom: {ZOOM_LINK}\n\nWe cannot proceed without a completed consent form. Questions? {LAB_EMAIL}\n\nBest regards,\n{LAB_NAME}	Reminder when consent is missing (~24h and ~48h nudge)
+EMAIL_REMINDER_CONSENT_NEEDED_HTML		Optional HTML for consent-needed reminder
+EMAIL_CANCEL_PARENT_SUBJECT	Appointment Cancelled: {DATE_TIME}	
+EMAIL_CANCEL_PARENT_BODY	This confirms that your Mind & Culture Lab appointment has been cancelled.\n\nChild: {CHILD_NAME}\nDate/Time: {DATE_TIME}\n\nIf you did not cancel or have questions, contact {LAB_EMAIL}.	
+EMAIL_CANCEL_PARENT_BODY_HTML		
+EMAIL_CANCEL_EXPERIMENTER_SUBJECT	Appointment Cancelled: {DATE_TIME}	
+EMAIL_CANCEL_EXPERIMENTER_BODY	A Mind & Culture Lab appointment has been cancelled.\n\nChild: {CHILD_NAME}\nParent: {PARENT_EMAIL}\nDate/Time: {DATE_TIME}\n\nThe time slot is now available for new bookings.	
+EMAIL_CANCEL_EXPERIMENTER_BODY_HTML		
+EMAIL_CANCEL_LAB_SUBJECT	Lab Appointment Cancelled: {DATE_TIME}	
+EMAIL_CANCEL_LAB_BODY	An appointment has been cancelled.\n\nChild: {CHILD_NAME}\nParent: {PARENT_EMAIL}\nExperimenter: {EXPERIMENTER}\nDate/Time: {DATE_TIME}\n\nThe time slot is now available.	
+EMAIL_CANCEL_LAB_BODY_HTML		
